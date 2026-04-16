@@ -14,6 +14,7 @@ import {
   History
 } from 'lucide-react';
 import { VideoCampaign, UserProfile } from './types';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
@@ -349,6 +350,7 @@ export default function App() {
           </div>
         </footer>
       </main>
+      <SpeedInsights />
     </div>
   );
 }
