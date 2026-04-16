@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: "Georgia", serif;
+  
+  --color-bg-black: #050505;
+  --color-surface-dark: #111111;
+  --color-accent: #C5A059;
+  --color-text-main: #E0E0E0;
+  --color-text-muted: #888888;
+  --color-border: #222222;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-black text-text-main font-sans;
+  }
+}
+
+.serif {
+  font-family: var(--font-serif);
+}
+
+.label-micro {
+  @apply text-[10px] uppercase tracking-[0.15em] font-bold text-accent;
+}
+
+.card-luxury {
+  background: linear-gradient(145deg, #161616, #0d0d0d);
+  @apply border border-border rounded-[12px];
+}
+
+.btn-accent {
+  @apply bg-accent text-black uppercase tracking-[0.15em] font-bold text-xs py-4 px-6 rounded-[4px] transition-all hover:brightness-110 active:scale-[0.98];
+}
+
+.input-luxury {
+  @apply w-full bg-black border border-border p-4 rounded-[4px] font-serif italic text-text-main focus:outline-none focus:border-accent/50 transition-all;
+}
